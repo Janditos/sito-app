@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "SITO",
+    "slug": "sito-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "SITO usa la cámara para adjuntar evidencia a las incidencias."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SITO registra la ubicación del aula al reportar una incidencia."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "SITO usa el micrófono para grabar notas de voz en las incidencias."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "SITO lee tus contactos para elegir a quién enviar un aviso."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "SITO guarda las evidencias de las incidencias en tu galería.",
+          "savePhotosPermission": "SITO guarda las evidencias de las incidencias en tu galería."
+        }
+      ],
+      "expo-status-bar",
+      "expo-asset",
+      "expo-sqlite"
+    ],
+    "android": {
+      "package": "mx.edu.uta.sito"
+    },
+    "ios": {
+      "bundleIdentifier": "mx.edu.uta.sito"
+    }
+  }
+}
